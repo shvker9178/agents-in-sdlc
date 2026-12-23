@@ -14,7 +14,7 @@ Copilot cloud agent 연습을 시작하기 전에 필요한 사항을 준비합�
 1. 새 브라우저 창에서 [Tailspin Toys 템플릿][tailspin-template]으로 이동합니다.
 2. 실습 리포지토리 페이지에서 **Use this template**을 선택한 다음 **Create a new repository**를 선택하여 리포지토리 복사본을 만듭니다.
 
-    ![Use this template 버튼](../../../_images/ex0-use-template.png)
+    ![이 템플릿 사용 버튼](../../../_images/ex0-use-template.png)
 
 3. GitHub 또는 Microsoft가 진행하는 행사에서 워크숍을 수행하는 경우 멘토의 안내를 따릅니다. 그렇지 않다면 GitHub Copilot을 사용할 수 있는 조직에 새 리포지토리를 만듭니다.
 

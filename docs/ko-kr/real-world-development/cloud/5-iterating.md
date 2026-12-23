@@ -41,7 +41,7 @@ Copilot cloud agent는 감독 없이 비동기적으로 작업하므로 안전�
 
 4. PR이 준비되면 **Files changed** 탭을 선택하여 변경 사항을 검토합니다.
 
-    ![Files changed 탭](../../../_images/shared-pr-files-changed.png)
+    ![변경된 파일 탭](../../../_images/shared-pr-files-changed.png)
 
 5. 새로 추가된 TSDoc 문서 주석과 기타 문서를 포함해 코드 변경 사항을 살펴봅니다. 정확한 변경 사항은 다를 수 있습니다.
 
